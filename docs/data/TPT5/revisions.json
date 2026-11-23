@@ -1,16 +1,23 @@
 {
   "code": "TPT5",
-  "fetchedAt": "2026-11-16T15:01:44Z",
-  "current": 58,
+  "fetchedAt": "2026-11-23T18:00:00Z",
+  "current": 59,
   "register": {
     "source": "https://manuals.dha.mil/Explore/Changes",
     "coversFrom": "2020-12-09",
-    "coversTo": "2026-11-10",
-    "listed": 58,
+    "coversTo": "2026-11-20",
+    "listed": 59,
     "unlisted": 0,
     "complete": true
   },
   "revisions": [
+    {
+      "change": 59,
+      "published": "2026-11-18",
+      "title": "Evolving Practices 26-005",
+      "conreq": "23995",
+      "package": "1370"
+    },
     {
       "change": 58,
       "published": "2026-11-10",

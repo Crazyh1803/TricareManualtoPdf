@@ -1,16 +1,16 @@
 {
-  "lastUpdated": "2026-11-16",
+  "lastUpdated": "2026-11-23",
   "manuals": [
     {
       "code": "TOT5",
       "name": "TRICARE Operations Manual (T-5)",
-      "latestChange": 68,
+      "latestChange": 70,
       "hasContent": true
     },
     {
       "code": "TPT5",
       "name": "TRICARE Policy Manual (T-5)",
-      "latestChange": 58,
+      "latestChange": 59,
       "hasContent": true
     },
     {
@@ -22,19 +22,19 @@
     {
       "code": "TST5",
       "name": "TRICARE Systems Manual (T-5)",
-      "latestChange": 40,
+      "latestChange": 41,
       "hasContent": true
     },
     {
       "code": "TO15",
       "name": "TRICARE Operations Manual (T-2017)",
-      "latestChange": 167,
+      "latestChange": 169,
       "hasContent": true
     },
     {
       "code": "TP15",
       "name": "TRICARE Policy Manual (T-2017)",
-      "latestChange": 167,
+      "latestChange": 168,
       "hasContent": true
     },
     {
@@ -46,7 +46,7 @@
     {
       "code": "TS15",
       "name": "TRICARE Systems Manual (T-2017)",
-      "latestChange": 102,
+      "latestChange": 103,
       "hasContent": true
     },
     {

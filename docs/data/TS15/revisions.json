@@ -1,16 +1,23 @@
 {
   "code": "TS15",
-  "fetchedAt": "2026-11-16T15:01:44Z",
-  "current": 102,
+  "fetchedAt": "2026-11-23T18:00:00Z",
+  "current": 103,
   "register": {
     "source": "https://manuals.dha.mil/Explore/Changes",
     "coversFrom": "2020-12-09",
-    "coversTo": "2026-11-10",
-    "listed": 61,
+    "coversTo": "2026-11-20",
+    "listed": 62,
     "unlisted": 41,
     "complete": false
   },
   "revisions": [
+    {
+      "change": 103,
+      "published": "2026-11-19",
+      "title": "Pre-Hospital Blood Transfusion (PHBT) Demonstration Project",
+      "conreq": "23975",
+      "package": "1371"
+    },
     {
       "change": 102,
       "published": "2026-09-17",

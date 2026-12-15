@@ -1,16 +1,23 @@
 {
   "code": "TS15",
-  "fetchedAt": "2026-11-23T18:00:00Z",
-  "current": 103,
+  "fetchedAt": "2026-12-15T00:49:56Z",
+  "current": 104,
   "register": {
     "source": "https://manuals.dha.mil/Explore/Changes",
     "coversFrom": "2020-12-09",
-    "coversTo": "2026-11-20",
-    "listed": 62,
+    "coversTo": "2026-12-14",
+    "listed": 63,
     "unlisted": 41,
     "complete": false
   },
   "revisions": [
+    {
+      "change": 104,
+      "published": "2026-12-14",
+      "title": "Provisional Coverage of Leadless Cardiac Pacemakers",
+      "conreq": "23912",
+      "package": "1375"
+    },
     {
       "change": 103,
       "published": "2026-11-19",

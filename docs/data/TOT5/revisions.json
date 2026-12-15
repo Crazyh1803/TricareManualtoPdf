@@ -1,16 +1,23 @@
 {
   "code": "TOT5",
-  "fetchedAt": "2026-11-23T18:00:00Z",
-  "current": 70,
+  "fetchedAt": "2026-12-15T00:49:56Z",
+  "current": 71,
   "register": {
     "source": "https://manuals.dha.mil/Explore/Changes",
     "coversFrom": "2020-12-09",
-    "coversTo": "2026-11-20",
-    "listed": 70,
+    "coversTo": "2026-12-14",
+    "listed": 71,
     "unlisted": 0,
     "complete": true
   },
   "revisions": [
+    {
+      "change": 71,
+      "published": "2026-12-10",
+      "title": "PMP Case Review Update",
+      "conreq": "23935",
+      "package": "1374"
+    },
     {
       "change": 70,
       "published": "2026-11-20",

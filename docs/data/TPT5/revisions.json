@@ -1,11 +1,11 @@
 {
   "code": "TPT5",
-  "fetchedAt": "2026-11-23T18:00:00Z",
+  "fetchedAt": "2026-12-15T00:49:56Z",
   "current": 59,
   "register": {
     "source": "https://manuals.dha.mil/Explore/Changes",
     "coversFrom": "2020-12-09",
-    "coversTo": "2026-11-20",
+    "coversTo": "2026-12-14",
     "listed": 59,
     "unlisted": 0,
     "complete": true

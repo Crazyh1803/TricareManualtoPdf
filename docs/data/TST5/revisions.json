@@ -1,16 +1,23 @@
 {
   "code": "TST5",
-  "fetchedAt": "2026-12-15T00:49:56Z",
-  "current": 41,
+  "fetchedAt": "2026-12-21T14:40:17Z",
+  "current": 42,
   "register": {
     "source": "https://manuals.dha.mil/Explore/Changes",
     "coversFrom": "2020-12-09",
-    "coversTo": "2026-12-14",
-    "listed": 41,
+    "coversTo": "2026-12-18",
+    "listed": 42,
     "unlisted": 0,
     "complete": true
   },
   "revisions": [
+    {
+      "change": 42,
+      "published": "2026-12-15",
+      "title": "Provisional Coverage of Leadless Cardiac Pacemakers",
+      "conreq": "23912",
+      "package": "1376"
+    },
     {
       "change": 41,
       "published": "2026-11-20",

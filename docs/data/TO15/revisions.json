@@ -1,16 +1,23 @@
 {
   "code": "TO15",
-  "fetchedAt": "2026-12-15T00:49:56Z",
-  "current": 170,
+  "fetchedAt": "2026-12-21T14:40:17Z",
+  "current": 171,
   "register": {
     "source": "https://manuals.dha.mil/Explore/Changes",
     "coversFrom": "2020-12-09",
-    "coversTo": "2026-12-14",
-    "listed": 90,
+    "coversTo": "2026-12-18",
+    "listed": 91,
     "unlisted": 80,
     "complete": false
   },
   "revisions": [
+    {
+      "change": 171,
+      "published": "2026-12-17",
+      "title": "Eliminating Dermatology Review for PS Laser Hair Removal for PFB",
+      "conreq": "23985",
+      "package": "1377"
+    },
     {
       "change": 170,
       "published": "2026-12-09",

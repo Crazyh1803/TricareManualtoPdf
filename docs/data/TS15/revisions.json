@@ -1,11 +1,11 @@
 {
   "code": "TS15",
-  "fetchedAt": "2026-12-15T00:49:56Z",
+  "fetchedAt": "2026-12-21T14:40:17Z",
   "current": 104,
   "register": {
     "source": "https://manuals.dha.mil/Explore/Changes",
     "coversFrom": "2020-12-09",
-    "coversTo": "2026-12-14",
+    "coversTo": "2026-12-18",
     "listed": 63,
     "unlisted": 41,
     "complete": false

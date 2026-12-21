@@ -1,16 +1,30 @@
 {
   "code": "TPT5",
-  "fetchedAt": "2026-12-15T00:49:56Z",
-  "current": 59,
+  "fetchedAt": "2026-12-21T14:40:17Z",
+  "current": 61,
   "register": {
     "source": "https://manuals.dha.mil/Explore/Changes",
     "coversFrom": "2020-12-09",
-    "coversTo": "2026-12-14",
-    "listed": 59,
+    "coversTo": "2026-12-18",
+    "listed": 61,
     "unlisted": 0,
     "complete": true
   },
   "revisions": [
+    {
+      "change": 61,
+      "published": "2026-12-18",
+      "title": "CY26 Cross Reference Update",
+      "conreq": "23978",
+      "package": "1378"
+    },
+    {
+      "change": 60,
+      "published": "2026-12-15",
+      "title": "Provisional Coverage of Leadless Cardiac Pacemakers",
+      "conreq": "23912",
+      "package": "1376"
+    },
     {
       "change": 59,
       "published": "2026-11-18",
